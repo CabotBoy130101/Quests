@@ -1,0 +1,672 @@
+=== DECIMATION ENTITIES ===          
+-------------------------
+Bandit
+Bird
+Bloater
+Boar
+Buck
+Demon
+Doggo
+Frail
+Gawker
+Hazmat
+Hulk
+Human
+Infected
+InfectedCrawler
+InfectedDog
+Mech
+Soldier
+TraderAmmunition
+TraderArmor
+TraderBackpack
+TraderBanker
+TraderBlackMarket
+TraderBounty
+TraderCarDealer
+TraderConvenience
+TraderDrugDealer
+TraderFood
+TraderFortification
+TraderGoldenCap
+TraderGuard
+TraderGuitar
+TraderGuns
+TraderHeavyGuns
+TraderMedical
+TraderSanta
+TraderScrap
+TraderSkins
+TraderWitch
+
+=== DECIMATION ITEMS ===
+----------------------------------- ----------------------------------------
+12gauge                             DECI_12GAUGE                            
+12gauge_box                         DECI_12GAUGE_BOX                        
+14_5x114mm                          DECI_14_5X114MM                         
+14_5x114mm_box                      DECI_14_5X114MM_BOX                     
+22                                  DECI_22                                 
+22_box                              DECI_22_BOX                             
+2x                                  DECI_2X                                 
+300winchester                       DECI_300WINCHESTER                      
+300winchester_box                   DECI_300WINCHESTER_BOX                  
+308winchester                       DECI_308WINCHESTER                      
+308winchester_box                   DECI_308WINCHESTER_BOX                  
+357                                 DECI_357                                
+357_box                             DECI_357_BOX                            
+380                                 DECI_380                                
+380_box                             DECI_380_BOX                            
+38special                           DECI_38SPECIAL                          
+38special_box                       DECI_38SPECIAL_BOX                      
+45acp                               DECI_45ACP                              
+45acp_box                           DECI_45ACP_BOX                          
+46mmGrenade                         DECI_46MMGRENADE                        
+4x                                  DECI_4X                                 
+50beowulf                           DECI_50BEOWULF                          
+50beowulf_box                       DECI_50BEOWULF_BOX                      
+50bmg                               DECI_50BMG                              
+50bmg_box                           DECI_50BMG_BOX                          
+5_45mm                              DECI_5_45MM                             
+5_45mm_box                          DECI_5_45MM_BOX                         
+5_45x39mm                           DECI_5_45X39MM                          
+5_45x39mm_box                       DECI_5_45X39MM_BOX                      
+5_56mm                              DECI_5_56MM                             
+5_56mm_box                          DECI_5_56MM_BOX                         
+7_62x25mm                           DECI_7_62X25MM                          
+7_62x25mm_box                       DECI_7_62X25MM_BOX                      
+7_62x39mm                           DECI_7_62X39MM                          
+7_62x39mm_box                       DECI_7_62X39MM_BOX                      
+7_62x45mm                           DECI_7_62X45MM                          
+7_62x45mm_box                       DECI_7_62X45MM_BOX                      
+7_62x51mm                           DECI_7_62X51MM                          
+7_62x51mm_box                       DECI_7_62X51MM_BOX                      
+7_62x54mm                           DECI_7_62X54MM                          
+7_62x54mm_box                       DECI_7_62X54MM_BOX                      
+7_92x57mm                           DECI_7_92X57MM                          
+7_92x57mm_box                       DECI_7_92X57MM_BOX                      
+8x                                  DECI_8X                                 
+9mm                                 DECI_9MM                                
+9mm_box                             DECI_9MM_BOX                            
+9x18mm                              DECI_9X18MM                             
+9x18mm_box                          DECI_9X18MM_BOX                         
+9x19mm                              DECI_9X19MM                             
+9x19mm_box                          DECI_9X19MM_BOX                         
+9x39mm                              DECI_9X39MM                             
+9x39mm_box                          DECI_9X39MM_BOX                         
+Item120mmMortarRound                DECI_ITEM120MMMORTARROUND               
+ItemAcidCanister                    DECI_ITEMACIDCANISTER                   
+ItemAxe                             DECI_ITEMAXE                            
+ItemBandage                         DECI_ITEMBANDAGE                        
+ItemBandageDirty                    DECI_ITEMBANDAGEDIRTY                   
+ItemBarChocolate                    DECI_ITEMBARCHOCOLATE                   
+ItemBarEnergyApple                  DECI_ITEMBARENERGYAPPLE                 
+ItemBarEnergyBlueberry              DECI_ITEMBARENERGYBLUEBERRY             
+ItemBarbedWire                      DECI_ITEMBARBEDWIRE                     
+ItemBaseballBat                     DECI_ITEMBASEBALLBAT                    
+ItemBaseballBatNails                DECI_ITEMBASEBALLBATNAILS               
+ItemBattery                         DECI_ITEMBATTERY                        
+ItemBirdMeat                        DECI_ITEMBIRDMEAT                       
+ItemBloodBag                        DECI_ITEMBLOODBAG                       
+ItemBoarMeat                        DECI_ITEMBOARMEAT                       
+ItemBottlecap                       DECI_ITEMBOTTLECAP                      
+ItemBottlecapGold                   DECI_ITEMBOTTLECAPGOLD                  
+ItemBottledBerryade                 DECI_ITEMBOTTLEDBERRYADE                
+ItemBottledCherryade                DECI_ITEMBOTTLEDCHERRYADE               
+ItemBottledCoke                     DECI_ITEMBOTTLEDCOKE                    
+ItemBottledIrnbru                   DECI_ITEMBOTTLEDIRNBRU                  
+ItemBottledLemonade                 DECI_ITEMBOTTLEDLEMONADE                
+ItemBottledLimeade                  DECI_ITEMBOTTLEDLIMEADE                 
+ItemBottledWater                    DECI_ITEMBOTTLEDWATER                   
+ItemBottledWhiskey                  DECI_ITEMBOTTLEDWHISKEY                 
+ItemButcherKnife                    DECI_ITEMBUTCHERKNIFE                   
+ItemCampfire                        DECI_ITEMCAMPFIRE                       
+ItemCandyCane                       DECI_ITEMCANDYCANE                      
+ItemCandyCorn                       DECI_ITEMCANDYCORN                      
+ItemCannedAppleGreen                DECI_ITEMCANNEDAPPLEGREEN               
+ItemCannedAppleRed                  DECI_ITEMCANNEDAPPLERED                 
+ItemCannedApplesauce                DECI_ITEMCANNEDAPPLESAUCE               
+ItemCannedBlackberry                DECI_ITEMCANNEDBLACKBERRY               
+ItemCannedBlueberry                 DECI_ITEMCANNEDBLUEBERRY                
+ItemCannedCarrot                    DECI_ITEMCANNEDCARROT                   
+ItemCannedChocolatePowder           DECI_ITEMCANNEDCHOCOLATEPOWDER          
+ItemCannedCustard                   DECI_ITEMCANNEDCUSTARD                  
+ItemCannedGrape                     DECI_ITEMCANNEDGRAPE                    
+ItemCannedKebab                     DECI_ITEMCANNEDKEBAB                    
+ItemCannedLemon                     DECI_ITEMCANNEDLEMON                    
+ItemCannedLime                      DECI_ITEMCANNEDLIME                     
+ItemCannedMacncheese                DECI_ITEMCANNEDMACNCHEESE               
+ItemCannedMushroom                  DECI_ITEMCANNEDMUSHROOM                 
+ItemCannedPeach                     DECI_ITEMCANNEDPEACH                    
+ItemCannedPear                      DECI_ITEMCANNEDPEAR                     
+ItemCannedSweetcorn                 DECI_ITEMCANNEDSWEETCORN                
+ItemCannedTuna                      DECI_ITEMCANNEDTUNA                     
+ItemChainsaw                        DECI_ITEMCHAINSAW                       
+ItemChestRig_Beige                  DECI_ITEMCHESTRIG_BEIGE                 
+ItemChestRig_Gray                   DECI_ITEMCHESTRIG_GRAY                  
+ItemChestRig_Green                  DECI_ITEMCHESTRIG_GREEN                 
+ItemChestRig_Snow                   DECI_ITEMCHESTRIG_SNOW                  
+ItemChocolateApple                  DECI_ITEMCHOCOLATEAPPLE                 
+ItemChoppedCocaLeaves               DECI_ITEMCHOPPEDCOCALEAVES              
+ItemCocaLeaves                      DECI_ITEMCOCALEAVES                     
+ItemCocaineProduce                  DECI_ITEMCOCAINEPRODUCE                 
+ItemCombatKnife                     DECI_ITEMCOMBATKNIFE                    
+ItemConstructionHammer              DECI_ITEMCONSTRUCTIONHAMMER             
+ItemCookedBirdMeat                  DECI_ITEMCOOKEDBIRDMEAT                 
+ItemCookedBoarMeat                  DECI_ITEMCOOKEDBOARMEAT                 
+ItemCookedDeerMeat                  DECI_ITEMCOOKEDDEERMEAT                 
+ItemCricketbat                      DECI_ITEMCRICKETBAT                     
+ItemCrispsBBQ                       DECI_ITEMCRISPSBBQ                      
+ItemCrispsCoolranch                 DECI_ITEMCRISPSCOOLRANCH                
+ItemCrispsNachocheese               DECI_ITEMCRISPSNACHOCHEESE              
+ItemCrowbar                         DECI_ITEMCROWBAR                        
+ItemDeerMeat                        DECI_ITEMDEERMEAT                       
+ItemDemonFlesh                      DECI_ITEMDEMONFLESH                     
+ItemDirtLump                        DECI_ITEMDIRTLUMP                       
+ItemDoorBlue_1                      DECI_ITEMDOORBLUE_1                     
+ItemDoorBlue_2                      DECI_ITEMDOORBLUE_2                     
+ItemDoorBlue_3                      DECI_ITEMDOORBLUE_3                     
+ItemDoorEmergency_1                 DECI_ITEMDOOREMERGENCY_1                
+ItemDoorEmergency_1_Locked          DECI_ITEMDOOREMERGENCY_1_LOCKED         
+ItemDoorEmergency_2                 DECI_ITEMDOOREMERGENCY_2                
+ItemDoorEmergency_3                 DECI_ITEMDOOREMERGENCY_3                
+ItemDoorGreen_1                     DECI_ITEMDOORGREEN_1                    
+ItemDoorGreen_2                     DECI_ITEMDOORGREEN_2                    
+ItemDoorGreen_3                     DECI_ITEMDOORGREEN_3                    
+ItemDoorMetal_1                     DECI_ITEMDOORMETAL_1                    
+ItemDoorOffice_1                    DECI_ITEMDOOROFFICE_1                   
+ItemDoorOrange_1                    DECI_ITEMDOORORANGE_1                   
+ItemDoorOrange_2                    DECI_ITEMDOORORANGE_2                   
+ItemDoorOrange_3                    DECI_ITEMDOORORANGE_3                   
+ItemDoorSecurity_1                  DECI_ITEMDOORSECURITY_1                 
+ItemDrainCleaner                    DECI_ITEMDRAINCLEANER                   
+ItemDrinkCanEnergy                  DECI_ITEMDRINKCANENERGY                 
+ItemDrinkCanEnergyBlueberry         DECI_ITEMDRINKCANENERGYBLUEBERRY        
+ItemDrinkCanEnergyCitrus            DECI_ITEMDRINKCANENERGYCITRUS           
+ItemDrinkCanWater                   DECI_ITEMDRINKCANWATER                  
+ItemDuffleBag                       DECI_ITEMDUFFLEBAG                      
+ItemDustedCocaLeaves                DECI_ITEMDUSTEDCOCALEAVES               
+ItemEmptyBloodBag                   DECI_ITEMEMPTYBLOODBAG                  
+ItemEmptyCan                        DECI_ITEMEMPTYCAN                       
+ItemFRAGGrenade                     DECI_ITEMFRAGGRENADE                    
+ItemFannyPack_Blue                  DECI_ITEMFANNYPACK_BLUE                 
+ItemFannyPack_Green                 DECI_ITEMFANNYPACK_GREEN                
+ItemFannyPack_Red                   DECI_ITEMFANNYPACK_RED                  
+ItemFannyPack_Yellow                DECI_ITEMFANNYPACK_YELLOW               
+ItemFireaxe                         DECI_ITEMFIREAXE                        
+ItemFirstAidKit                     DECI_ITEMFIRSTAIDKIT                    
+ItemGPS                             DECI_ITEMGPS                            
+ItemGlider                          DECI_ITEMGLIDER                         
+ItemGuitar                          DECI_ITEMGUITAR                         
+ItemHammer                          DECI_ITEMHAMMER                         
+ItemHikingPack_Gray                 DECI_ITEMHIKINGPACK_GRAY                
+ItemHikingPack_Green                DECI_ITEMHIKINGPACK_GREEN               
+ItemHikingPack_Tan                  DECI_ITEMHIKINGPACK_TAN                 
+ItemHugeMilitaryPack_Black          DECI_ITEMHUGEMILITARYPACK_BLACK         
+ItemHugeMilitaryPack_Green          DECI_ITEMHUGEMILITARYPACK_GREEN         
+ItemHugeMilitaryPack_Snow           DECI_ITEMHUGEMILITARYPACK_SNOW          
+ItemHugeMilitaryPack_Tan            DECI_ITEMHUGEMILITARYPACK_TAN           
+ItemIcePick                         DECI_ITEMICEPICK                        
+ItemInfectedFlesh                   DECI_ITEMINFECTEDFLESH                  
+ItemJerryCan                        DECI_ITEMJERRYCAN                       
+ItemK9Harness                       DECI_ITEMK9HARNESS                      
+ItemKitConcertina                   DECI_ITEMKITCONCERTINA                  
+ItemKitMetalWall                    DECI_ITEMKITMETALWALL                   
+ItemKitSandbagStack                 DECI_ITEMKITSANDBAGSTACK                
+ItemKitSandbagStackBeige            DECI_ITEMKITSANDBAGSTACKBEIGE           
+ItemLaboratoryKeycard               DECI_ITEMLABORATORYKEYCARD              
+ItemLandmine                        DECI_ITEMLANDMINE                       
+ItemLockpick                        DECI_ITEMLOCKPICK                       
+ItemLog                             DECI_ITEMLOG                            
+ItemMRE                             DECI_ITEMMRE                            
+ItemMRECooked                       DECI_ITEMMRECOOKED                      
+ItemMachete                         DECI_ITEMMACHETE                        
+ItemMapDeci                         DECI_ITEMMAPDECI                        
+ItemMarshmallows                    DECI_ITEMMARSHMALLOWS                   
+ItemMetalRod                        DECI_ITEMMETALROD                       
+ItemMethProduce                     DECI_ITEMMETHPRODUCE                    
+ItemMilitaryKeycard                 DECI_ITEMMILITARYKEYCARD                
+ItemMolotov                         DECI_ITEMMOLOTOV                        
+ItemMortarGun                       DECI_ITEMMORTARGUN                      
+ItemPackagedCocaine                 DECI_ITEMPACKAGEDCOCAINE                
+ItemPackagedMeth                    DECI_ITEMPACKAGEDMETH                   
+ItemPackagingPaper                  DECI_ITEMPACKAGINGPAPER                 
+ItemPainKillers                     DECI_ITEMPAINKILLERS                    
+ItemParachute                       DECI_ITEMPARACHUTE                      
+ItemPartyHorn                       DECI_ITEMPARTYHORN                      
+ItemPastyDustedCocaLeaves           DECI_ITEMPASTYDUSTEDCOCALEAVES          
+ItemPeppermint                      DECI_ITEMPEPPERMINT                     
+ItemPick                            DECI_ITEMPICK                           
+ItemPlateCarrier_Beige              DECI_ITEMPLATECARRIER_BEIGE             
+ItemPlateCarrier_Gray               DECI_ITEMPLATECARRIER_GRAY              
+ItemPlateCarrier_Green              DECI_ITEMPLATECARRIER_GREEN             
+ItemPoliceBaton                     DECI_ITEMPOLICEBATON                    
+ItemPropellerTrap                   DECI_ITEMPROPELLERTRAP                  
+ItemPunjiSticks                     DECI_ITEMPUNJISTICKS                    
+ItemPyroPowderBlue                  DECI_ITEMPYROPOWDERBLUE                 
+ItemPyroPowderGreen                 DECI_ITEMPYROPOWDERGREEN                
+ItemPyroPowderOrange                DECI_ITEMPYROPOWDERORANGE               
+ItemPyroPowderPink                  DECI_ITEMPYROPOWDERPINK                 
+ItemPyroPowderRed                   DECI_ITEMPYROPOWDERRED                  
+ItemPyroPowderWhite                 DECI_ITEMPYROPOWDERWHITE                
+ItemPyroPowderYellow                DECI_ITEMPYROPOWDERYELLOW               
+ItemRadio                           DECI_ITEMRADIO                          
+ItemRag                             DECI_ITEMRAG                            
+ItemRagDirty                        DECI_ITEMRAGDIRTY                       
+ItemRangeFinder                     DECI_ITEMRANGEFINDER                    
+ItemReeses                          DECI_ITEMREESES                         
+ItemRiotshield                      DECI_ITEMRIOTSHIELD                     
+ItemRock                            DECI_ITEMROCK                           
+ItemRockCoal                        DECI_ITEMROCKCOAL                       
+ItemRotationToolReset               DECI_ITEMROTATIONTOOLRESET              
+ItemRotationToolX                   DECI_ITEMROTATIONTOOLX                  
+ItemRotationToolY                   DECI_ITEMROTATIONTOOLY                  
+ItemRotationToolZ                   DECI_ITEMROTATIONTOOLZ                  
+ItemSandLump                        DECI_ITEMSANDLUMP                       
+ItemScrapAcetone                    DECI_ITEMSCRAPACETONE                   
+ItemScrapCigarettes                 DECI_ITEMSCRAPCIGARETTES                
+ItemScrapDuctTape                   DECI_ITEMSCRAPDUCTTAPE                  
+ItemScrapLyePacket                  DECI_ITEMSCRAPLYEPACKET                 
+ItemScrapMilitaryGasAnalyzer        DECI_ITEMSCRAPMILITARYGASANALYZER       
+ItemScrapMilitaryGasMaskFilter      DECI_ITEMSCRAPMILITARYGASMASKFILTER     
+ItemScrapMilitaryGunPowder          DECI_ITEMSCRAPMILITARYGUNPOWDER         
+ItemScrapMonitorCPU                 DECI_ITEMSCRAPMONITORCPU                
+ItemScrapMonitorCapacitors          DECI_ITEMSCRAPMONITORCAPACITORS         
+ItemScrapMonitorFlashdrive          DECI_ITEMSCRAPMONITORFLASHDRIVE         
+ItemScrapMonitorGraphicsCard        DECI_ITEMSCRAPMONITORGRAPHICSCARD       
+ItemScrapMonitorGraphicsCardFixed   DECI_ITEMSCRAPMONITORGRAPHICSCARDFIXED  
+ItemScrapMonitorRAM                 DECI_ITEMSCRAPMONITORRAM                
+ItemScrapMonitorSSD                 DECI_ITEMSCRAPMONITORSSD                
+ItemScrapPhone                      DECI_ITEMSCRAPPHONE                     
+ItemScrapPliers                     DECI_ITEMSCRAPPLIERS                    
+ItemScrapPropaneTank                DECI_ITEMSCRAPPROPANETANK               
+ItemScrapScrewdriver                DECI_ITEMSCRAPSCREWDRIVER               
+ItemScrapWD40                       DECI_ITEMSCRAPWD40                      
+ItemScrapWaterFilter                DECI_ITEMSCRAPWATERFILTER               
+ItemScrapWrench                     DECI_ITEMSCRAPWRENCH                    
+ItemSecurityKeycard                 DECI_ITEMSECURITYKEYCARD                
+ItemSelectionTool                   DECI_ITEMSELECTIONTOOL                  
+ItemShovel                          DECI_ITEMSHOVEL                         
+ItemSignalGrenadeGreen              DECI_ITEMSIGNALGRENADEGREEN             
+ItemSignalGrenadeRed                DECI_ITEMSIGNALGRENADERED               
+ItemSmokeGrenade                    DECI_ITEMSMOKEGRENADE                   
+ItemSplint                          DECI_ITEMSPLINT                         
+ItemStunGrenade                     DECI_ITEMSTUNGRENADE                    
+ItemSupplyDropRadio                 DECI_ITEMSUPPLYDROPRADIO                
+ItemSyringeAdrenaline               DECI_ITEMSYRINGEADRENALINE              
+ItemSyringeBlood                    DECI_ITEMSYRINGEBLOOD                   
+ItemSyringeCure                     DECI_ITEMSYRINGECURE                    
+ItemSyringeEmpty                    DECI_ITEMSYRINGEEMPTY                   
+ItemSyringeInfection                DECI_ITEMSYRINGEINFECTION               
+ItemSyringeMorphine                 DECI_ITEMSYRINGEMORPHINE                
+ItemTearGasGrenade                  DECI_ITEMTEARGASGRENADE                 
+ItemToffeeApple                     DECI_ITEMTOFFEEAPPLE                    
+ItemTrimmingScissors                DECI_ITEMTRIMMINGSCISSORS               
+ItemTurret                          DECI_ITEMTURRET                         
+ItemTurret_Placeable                DECI_ITEMTURRET_PLACEABLE               
+ItemTurret_Rogue                    DECI_ITEMTURRET_ROGUE                   
+ItemVestDetonator                   DECI_ITEMVESTDETONATOR                  
+ItemVitaminCapsules                 DECI_ITEMVITAMINCAPSULES                
+ItemWire                            DECI_ITEMWIRE                           
+ItemWireCoil                        DECI_ITEMWIRECOIL                       
+VehicleSpawnerATV                   DECI_VEHICLESPAWNERATV                  
+VehicleSpawnerBTR70                 DECI_VEHICLESPAWNERBTR70                
+VehicleSpawnerBuggy                 DECI_VEHICLESPAWNERBUGGY                
+VehicleSpawnerHummer                DECI_VEHICLESPAWNERHUMMER               
+VehicleSpawnerM35                   DECI_VEHICLESPAWNERM35                  
+aa12                                DECI_AA12                               
+aa12Mag                             DECI_AA12MAG                            
+acr                                 DECI_ACR                                
+acrMag                              DECI_ACRMAG                             
+ak12                                DECI_AK12                               
+ak12Mag                             DECI_AK12MAG                            
+ak74                                DECI_AK74                               
+ak74Mag                             DECI_AK74MAG                            
+akm                                 DECI_AKM                                
+akms                                DECI_AKMS                               
+aks74                               DECI_AKS74                              
+aks74u                              DECI_AKS74U                             
+aks74uMag                           DECI_AKS74UMAG                          
+aps                                 DECI_APS                                
+apsMag                              DECI_APSMAG                             
+ar15                                DECI_AR15                               
+ar15Mag                             DECI_AR15MAG                            
+ar15beowulf                         DECI_AR15BEOWULF                        
+ar15beowulfMag                      DECI_AR15BEOWULFMAG                     
+arSuppressor                        DECI_ARSUPPRESSOR                       
+asval                               DECI_ASVAL                              
+asvalMag                            DECI_ASVALMAG                           
+aug1                                DECI_AUG1                               
+aug3                                DECI_AUG3                               
+aug3para                            DECI_AUG3PARA                           
+augMag                              DECI_AUGMAG                             
+augparaMag                          DECI_AUGPARAMAG                         
+balaclava                           DECI_BALACLAVA                          
+banditBoots                         DECI_BANDITBOOTS                        
+banditHelm                          DECI_BANDITHELM                         
+banditPants                         DECI_BANDITPANTS                        
+banditVest                          DECI_BANDITVEST                         
+barettam9                           DECI_BARETTAM9                          
+barettam9Mag                        DECI_BARETTAM9MAG                       
+barrett                             DECI_BARRETT                            
+barrettMag                          DECI_BARRETTMAG                         
+bayonet                             DECI_BAYONET                            
+benellim4                           DECI_BENELLIM4                          
+bolt                                DECI_BOLT                               
+browninghp                          DECI_BROWNINGHP                         
+browninghpMag                       DECI_BROWNINGHPMAG                      
+bulletproofvest                     DECI_BULLETPROOFVEST                    
+capBlue                             DECI_CAPBLUE                            
+capGreen                            DECI_CAPGREEN                           
+capMaga                             DECI_CAPMAGA                            
+capRed                              DECI_CAPRED                             
+casual1Boots                        DECI_CASUAL1BOOTS                       
+casual1Pants                        DECI_CASUAL1PANTS                       
+casual1Vest                         DECI_CASUAL1VEST                        
+casual2Boots                        DECI_CASUAL2BOOTS                       
+casual2Pants                        DECI_CASUAL2PANTS                       
+casual2Vest                         DECI_CASUAL2VEST                        
+casual3Boots                        DECI_CASUAL3BOOTS                       
+casual3Pants                        DECI_CASUAL3PANTS                       
+casual3Vest                         DECI_CASUAL3VEST                        
+casual4Vest                         DECI_CASUAL4VEST                        
+casual5Vest                         DECI_CASUAL5VEST                        
+colt                                DECI_COLT                               
+coltMag                             DECI_COLTMAG                            
+crotchbow                           DECI_CROTCHBOW                          
+cz52                                DECI_CZ52                               
+cz52Mag                             DECI_CZ52MAG                            
+dbarrel                             DECI_DBARREL                            
+dbarrels                            DECI_DBARRELS                           
+deagle                              DECI_DEAGLE                             
+deagleMag                           DECI_DEAGLEMAG                          
+dragunovScope                       DECI_DRAGUNOVSCOPE                      
+fal                                 DECI_FAL                                
+falMag                              DECI_FALMAG                             
+famas                               DECI_FAMAS                              
+famasMag                            DECI_FAMASMAG                           
+famasi                              DECI_FAMASI                             
+famasiMag                           DECI_FAMASIMAG                          
+flashlight                          DECI_FLASHLIGHT                         
+fn57x28mm                           DECI_FN57X28MM                          
+fn57x28mm_box                       DECI_FN57X28MM_BOX                      
+fnscar                              DECI_FNSCAR                             
+fnscarMag                           DECI_FNSCARMAG                          
+fnscarhamr                          DECI_FNSCARHAMR                         
+fnscarhamrMag                       DECI_FNSCARHAMRMAG                      
+fnscarl                             DECI_FNSCARL                            
+fnscarlMag                          DECI_FNSCARLMAG                         
+fnscarsc                            DECI_FNSCARSC                           
+fnscarscMag                         DECI_FNSCARSCMAG                        
+fnscarssr                           DECI_FNSCARSSR                          
+fnscarssrMag                        DECI_FNSCARSSRMAG                       
+foregrip                            DECI_FOREGRIP                           
+g36c                                DECI_G36C                               
+g36cMag                             DECI_G36CMAG                            
+g3a3                                DECI_G3A3                               
+g3a3Mag                             DECI_G3A3MAG                            
+g3a4                                DECI_G3A4                               
+g3a4Mag                             DECI_G3A4MAG                            
+galil                               DECI_GALIL                              
+galilMag                            DECI_GALILMAG                           
+galilsar                            DECI_GALILSAR                           
+gasmask                             DECI_GASMASK                            
+gasmaskmilitary                     DECI_GASMASKMILITARY                    
+ghillieBoots                        DECI_GHILLIEBOOTS                       
+ghillieBootsSnow                    DECI_GHILLIEBOOTSSNOW                   
+ghillieHelm                         DECI_GHILLIEHELM                        
+ghillieHelmSnow                     DECI_GHILLIEHELMSNOW                    
+ghilliePants                        DECI_GHILLIEPANTS                       
+ghilliePantsSnow                    DECI_GHILLIEPANTSSNOW                   
+ghillieVest                         DECI_GHILLIEVEST                        
+ghillieVestSnow                     DECI_GHILLIEVESTSNOW                    
+glock17                             DECI_GLOCK17                            
+glock17Mag                          DECI_GLOCK17MAG                         
+hazmatBoots                         DECI_HAZMATBOOTS                        
+hazmatHelm                          DECI_HAZMATHELM                         
+hazmatPants                         DECI_HAZMATPANTS                        
+hazmatVest                          DECI_HAZMATVEST                         
+hk_4_6x30                           DECI_HK_4_6X30                          
+hk_4_6x30_box                       DECI_HK_4_6X30_BOX                      
+honeyBadgerMag                      DECI_HONEYBADGERMAG                     
+honeybadger                         DECI_HONEYBADGER                        
+hoodie1                             DECI_HOODIE1                            
+hoodie2                             DECI_HOODIE2                            
+hoodie3                             DECI_HOODIE3                            
+hoodie4                             DECI_HOODIE4                            
+hoodie5                             DECI_HOODIE5                            
+hoodie6                             DECI_HOODIE6                            
+hoodie7                             DECI_HOODIE7                            
+hoodie8                             DECI_HOODIE8                            
+hoodie9                             DECI_HOODIE9                            
+insas                               DECI_INSAS                              
+insasMag                            DECI_INSASMAG                           
+itric_bolt                          DECI_ITRIC_BOLT                         
+itric_bolt_box                      DECI_ITRIC_BOLT_BOX                     
+jng90                               DECI_JNG90                              
+jng90Mag                            DECI_JNG90MAG                           
+juggernautBoots                     DECI_JUGGERNAUTBOOTS                    
+juggernautBootsGray                 DECI_JUGGERNAUTBOOTSGRAY                
+juggernautHelm                      DECI_JUGGERNAUTHELM                     
+juggernautHelmGray                  DECI_JUGGERNAUTHELMGRAY                 
+juggernautPants                     DECI_JUGGERNAUTPANTS                    
+juggernautPantsGray                 DECI_JUGGERNAUTPANTSGRAY                
+juggernautVest                      DECI_JUGGERNAUTVEST                     
+juggernautVestGray                  DECI_JUGGERNAUTVESTGRAY                 
+kar98k                              DECI_KAR98K                             
+kar98kMag                           DECI_KAR98KMAG                          
+kms72                               DECI_KMS72                              
+kms72Mag                            DECI_KMS72MAG                           
+kp31                                DECI_KP31                               
+kp31Mag                             DECI_KP31MAG                            
+ks23                                DECI_KS23                               
+l115a3                              DECI_L115A3                             
+l115a3Mag                           DECI_L115A3MAG                          
+l85a1                               DECI_L85A1                              
+l85a1Mag                            DECI_L85A1MAG                           
+laser                               DECI_LASER                              
+m110                                DECI_M110                               
+m110Mag                             DECI_M110MAG                            
+m14                                 DECI_M14                                
+m14Mag                              DECI_M14MAG                             
+m16a1                               DECI_M16A1                              
+m16a1Mag                            DECI_M16A1MAG                           
+m16a2                               DECI_M16A2                              
+m16a2Mag                            DECI_M16A2MAG                           
+m1919a6                             DECI_M1919A6                            
+m1919a6Mag                          DECI_M1919A6MAG                         
+m1934                               DECI_M1934                              
+m1934Mag                            DECI_M1934MAG                           
+m1garand                            DECI_M1GARAND                           
+m1garandMag                         DECI_M1GARANDMAG                        
+m231                                DECI_M231                               
+m231Mag                             DECI_M231MAG                            
+m240                                DECI_M240                               
+m240Mag                             DECI_M240MAG                            
+m4a4                                DECI_M4A4                               
+m4a4Mag                             DECI_M4A4MAG                            
+m60                                 DECI_M60                                
+m60Mag                              DECI_M60MAG                             
+m79                                 DECI_M79                                
+makarov                             DECI_MAKAROV                            
+makarovMag                          DECI_MAKAROVMAG                         
+marineBoots                         DECI_MARINEBOOTS                        
+marineHat                           DECI_MARINEHAT                          
+marineHelm                          DECI_MARINEHELM                         
+marinePants                         DECI_MARINEPANTS                        
+marineVest                          DECI_MARINEVEST                         
+marineVestMedical                   DECI_MARINEVESTMEDICAL                  
+marineblackBoots                    DECI_MARINEBLACKBOOTS                   
+marineblackHat                      DECI_MARINEBLACKHAT                     
+marineblackHelm                     DECI_MARINEBLACKHELM                    
+marineblackPants                    DECI_MARINEBLACKPANTS                   
+marineblackVest                     DECI_MARINEBLACKVEST                    
+marineblackVestMedical              DECI_MARINEBLACKVESTMEDICAL             
+marineblueBoots                     DECI_MARINEBLUEBOOTS                    
+marineblueHelm                      DECI_MARINEBLUEHELM                     
+marinebluePants                     DECI_MARINEBLUEPANTS                    
+marineblueVest                      DECI_MARINEBLUEVEST                     
+marineforestBoots                   DECI_MARINEFORESTBOOTS                  
+marineforestHat                     DECI_MARINEFORESTHAT                    
+marineforestHelm                    DECI_MARINEFORESTHELM                   
+marineforestPants                   DECI_MARINEFORESTPANTS                  
+marineforestVest                    DECI_MARINEFORESTVEST                   
+marineforestVestMedical             DECI_MARINEFORESTVESTMEDICAL            
+marinefuryBoots                     DECI_MARINEFURYBOOTS                    
+marinefuryHelm                      DECI_MARINEFURYHELM                     
+marinefuryPants                     DECI_MARINEFURYPANTS                    
+marinefuryVest                      DECI_MARINEFURYVEST                     
+marinesnowBoots                     DECI_MARINESNOWBOOTS                    
+marinesnowHat                       DECI_MARINESNOWHAT                      
+marinesnowHelm                      DECI_MARINESNOWHELM                     
+marinesnowPants                     DECI_MARINESNOWPANTS                    
+marinesnowVest                      DECI_MARINESNOWVEST                     
+marinesnowVestMedical               DECI_MARINESNOWVESTMEDICAL              
+marineurbanBoots                    DECI_MARINEURBANBOOTS                   
+marineurbanHat                      DECI_MARINEURBANHAT                     
+marineurbanHelm                     DECI_MARINEURBANHELM                    
+marineurbanPants                    DECI_MARINEURBANPANTS                   
+marineurbanVest                     DECI_MARINEURBANVEST                    
+marineurbanVestMedical              DECI_MARINEURBANVESTMEDICAL             
+mg3                                 DECI_MG3                                
+mg3Mag                              DECI_MG3MAG                             
+mgSuppressor                        DECI_MGSUPPRESSOR                       
+mglml1l                             DECI_MGLML1L                            
+militaryvest                        DECI_MILITARYVEST                       
+militaryvestbeige                   DECI_MILITARYVESTBEIGE                  
+militaryvestblack                   DECI_MILITARYVESTBLACK                  
+militaryvesthunter                  DECI_MILITARYVESTHUNTER                 
+militaryvestsnow                    DECI_MILITARYVESTSNOW                   
+militiaBoots                        DECI_MILITIABOOTS                       
+militiaHelm                         DECI_MILITIAHELM                        
+militiaPants                        DECI_MILITIAPANTS                       
+militiaVest                         DECI_MILITIAVEST                        
+minigun                             DECI_MINIGUN                            
+minigunMag                          DECI_MINIGUNMAG                         
+mk48                                DECI_MK48                               
+mk48Mag                             DECI_MK48MAG                            
+model642                            DECI_MODEL642                           
+mosinnagant                         DECI_MOSINNAGANT                        
+mosinnagantMag                      DECI_MOSINNAGANTMAG                     
+mp40                                DECI_MP40                               
+mp40Mag                             DECI_MP40MAG                            
+mp5a3                               DECI_MP5A3                              
+mp5a3Mag                            DECI_MP5A3MAG                           
+mp7                                 DECI_MP7                                
+mp7Mag                              DECI_MP7MAG                             
+mpi40                               DECI_MPI40                              
+mpi40Mag                            DECI_MPI40MAG                           
+mpt76                               DECI_MPT76                              
+mpt76Mag                            DECI_MPT76MAG                           
+nvgoggles                           DECI_NVGOGGLES                          
+nvgoggles_fury                      DECI_NVGOGGLES_FURY                     
+nypdBoots                           DECI_NYPDBOOTS                          
+nypdCoat                            DECI_NYPDCOAT                           
+nypdHelm                            DECI_NYPDHELM                           
+nypdPants                           DECI_NYPDPANTS                          
+nypdShirt                           DECI_NYPDSHIRT                          
+p90                                 DECI_P90                                
+p90Mag                              DECI_P90MAG                             
+parafal                             DECI_PARAFAL                            
+parafalMag                          DECI_PARAFALMAG                         
+pistolSuppressor                    DECI_PISTOLSUPPRESSOR                   
+pkm                                 DECI_PKM                                
+pkmMag                              DECI_PKMMAG                             
+pkp                                 DECI_PKP                                
+pkpMag                              DECI_PKPMAG                             
+policevest                          DECI_POLICEVEST                         
+pressvest                           DECI_PRESSVEST                          
+r870                                DECI_R870                               
+ragingbull                          DECI_RAGINGBULL                         
+reddot                              DECI_REDDOT                             
+rpd                                 DECI_RPD                                
+rpdMag                              DECI_RPDMAG                             
+rpg18                               DECI_RPG18                              
+rpg18Rocket                         DECI_RPG18ROCKET                        
+rpg18RocketHS                       DECI_RPG18ROCKETHS                      
+rpg18RocketNWH                      DECI_RPG18ROCKETNWH                     
+rpg7                                DECI_RPG7                               
+rpg7Rocket                          DECI_RPG7ROCKET                         
+rpk                                 DECI_RPK                                
+rpk74                               DECI_RPK74                              
+rpk74Mag                            DECI_RPK74MAG                           
+rpkMag                              DECI_RPKMAG                             
+santahat                            DECI_SANTAHAT                           
+sasBoots                            DECI_SASBOOTS                           
+sasHelm                             DECI_SASHELM                            
+sasPants                            DECI_SASPANTS                           
+sasVest                             DECI_SASVEST                            
+shotgunSuppressor                   DECI_SHOTGUNSUPPRESSOR                  
+sks                                 DECI_SKS                                
+sksMag                              DECI_SKSMAG                             
+smgSuppressor                       DECI_SMGSUPPRESSOR                      
+sp6                                 DECI_SP6                                
+sp6_box                             DECI_SP6_BOX                            
+spas12                              DECI_SPAS12                             
+spetsnazBoots                       DECI_SPETSNAZBOOTS                      
+spetsnazHelm                        DECI_SPETSNAZHELM                       
+spetsnazPants                       DECI_SPETSNAZPANTS                      
+spetsnazVest                        DECI_SPETSNAZVEST                       
+spraycan                            DECI_SPRAYCAN                           
+stenmk2                             DECI_STENMK2                            
+stenmk2Mag                          DECI_STENMK2MAG                         
+suicidevest                         DECI_SUICIDEVEST                        
+sv98                                DECI_SV98                               
+sv98Mag                             DECI_SV98MAG                            
+svd                                 DECI_SVD                                
+svdMag                              DECI_SVDMAG                             
+svt40                               DECI_SVT40                              
+svt40Mag                            DECI_SVT40MAG                           
+thompson                            DECI_THOMPSON                           
+thompsonMag                         DECI_THOMPSONMAG                        
+thompsoni                           DECI_THOMPSONI                          
+thompsoniMag                        DECI_THOMPSONIMAG                       
+uahdHelmet                          DECI_UAHDHELMET                         
+ump45                               DECI_UMP45                              
+ump45Mag                            DECI_UMP45MAG                           
+uzi                                 DECI_UZI                                
+uziMag                              DECI_UZIMAG                             
+vector                              DECI_VECTOR                             
+vectorMag                           DECI_VECTORMAG                          
+vz24                                DECI_VZ24                               
+vz24Mag                             DECI_VZ24MAG                            
+vz52                                DECI_VZ52                               
+vz52Mag                             DECI_VZ52MAG                            
+vz58                                DECI_VZ58                               
+vz58Mag                             DECI_VZ58MAG                            
+xm177                               DECI_XM177                              
+xm177Mag                            DECI_XM177MAG                           
+
+=== REQUIEM ITEMS (weapons/armor/gear) - only individually-confirmed IDs listed ===
+Registered ID                       Bukkit Material name (reference only)    Status
+----------------------------------- ---------------------------------------- ------
+ItemHugeMilitaryPack_Gray           DECI_ITEMHUGEMILITARYPACK_GRAY           CONFIRMED
+aa12                                DECI_AA12                                CONFIRMED
+akmMag                              DECI_AKMMAG                              CONFIRMED
+asval                               DECI_ASVAL                               CONFIRMED
+balaclava_snow                      DECI_BALACLAVA_SNOW                      CONFIRMED
+barrett                             DECI_BARRETT                             CONFIRMED
+juggernautBootsGolden               DECI_JUGGERNAUTBOOTSGOLDEN               CONFIRMED
+juggernautBootsPink                 DECI_JUGGERNAUTBOOTSPINK                 CONFIRMED
+juggernautBootsWhite                DECI_JUGGERNAUTBOOTSWHITE                CONFIRMED
+juggernautHelmGolden                DECI_JUGGERNAUTHELMGOLDEN                CONFIRMED
+juggernautHelmPink                  DECI_JUGGERNAUTHELMPINK                  CONFIRMED
+juggernautHelmWhite                 DECI_JUGGERNAUTHELMWHITE                 CONFIRMED
+juggernautPantsGolden               DECI_JUGGERNAUTPANTSGOLDEN               CONFIRMED
+juggernautPantsPink                 DECI_JUGGERNAUTPANTSPINK                 CONFIRMED
+juggernautPantsWhite                DECI_JUGGERNAUTPANTSWHITE                CONFIRMED
+juggernautVestGolden                DECI_JUGGERNAUTVESTGOLDEN                CONFIRMED
+juggernautVestPink                  DECI_JUGGERNAUTVESTPINK                  CONFIRMED
+juggernautVestWhite                 DECI_JUGGERNAUTVESTWHITE                 CONFIRMED
+marineblackVestMedical              DECI_MARINEBLACKVESTMEDICAL              CONFIRMED
+marinemarshalBoots                  DECI_MARINEMARSHALBOOTS                  CONFIRMED
+marinemarshalHelm                   DECI_MARINEMARSHALHELM                   CONFIRMED
+marinemarshalPants                  DECI_MARINEMARSHALPANTS                  CONFIRMED
+marinemarshalVest                   DECI_MARINEMARSHALVEST                   CONFIRMED
+marinesfBoots                       DECI_MARINESFBOOTS                       CONFIRMED
+marinesfHelm                        DECI_MARINESFHELM                        CONFIRMED
+marinesfPants                       DECI_MARINESFPANTS                       CONFIRMED
+marinesfVest                        DECI_MARINESFVEST                        CONFIRMED
+militaryvestgray                    DECI_MILITARYVESTGRAY                    CONFIRMED
+nvgoggles_marshal                   DECI_NVGOGGLES_MARSHAL                   CONFIRMED
+svd                                 DECI_SVD                                 CONFIRMED
+testvest                            DECI_TESTVEST                            CONFIRMED

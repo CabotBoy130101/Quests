@@ -1,0 +1,47 @@
+quests:
+
+  Drug:
+    description: "Produce 5 units of raw Methamphetamine."
+    type: COLLECT_ITEM
+    target: ItemMethProduce
+    target-display-name: Methamphetamine
+    amount: 5
+    category: decimation_drugs
+    reward-caps: 40
+
+  Drug1:
+    description: "Package 10 units of Methamphetamine ready for sale."
+    type: COLLECT_ITEM
+    target: ItemPackagedMeth
+    target-display-name: Packaged Methamphetamine
+    amount: 10
+    category: decimation_drugs
+    reward-caps: 80
+
+  Drug2:
+    description: "Produce 5 units of raw Cocaine."
+    type: COLLECT_ITEM
+    target: ItemCocaineProduce
+    target-display-name: Cocaine Produce
+    amount: 5
+    category: decimation_drugs
+    reward-caps: 40
+
+  Drug3:
+    description: "Package 10 units of Cocaine ready for sale."
+    type: COLLECT_ITEM
+    target: ItemPackagedCocaine
+    target-display-name: Packaged Cocaine
+    amount: 10
+    category: decimation_drugs
+    reward-caps: 80
+
+  Drug4:
+    description: "Craft or find 5 Morphine Syringes for emergencies."
+    type: COLLECT_ITEM
+    target: ItemSyringeMorphine
+    target-display-name: Morphine Syringe
+    amount: 5
+    category: decimation_drugs
+    reward-item: ItemScrapPhone
+    reward-item-amount: 2

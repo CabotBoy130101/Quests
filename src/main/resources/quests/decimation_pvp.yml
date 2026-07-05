@@ -1,0 +1,17 @@
+quests:
+
+  Pvp:
+    description: "Not every threat is infected. Kill 5 other players."
+    type: KILL_PLAYER
+    amount: 5
+    category: decimation_pvp
+    reward-caps: 50
+
+  Pvp1:
+    description: "Prove you're the deadliest survivor around. Kill 15 players."
+    type: KILL_PLAYER
+    amount: 15
+    category: decimation_pvp
+    reward-item: ItemScrapPropaneTank
+    reward-item-amount: 3
+    reward-caps: 150

@@ -1,0 +1,37 @@
+quests:
+
+  Resource:
+    description: "Duct tape can fix almost anything in the wasteland."
+    type: COLLECT_ITEM
+    target: ItemScrapDuctTape
+    target-display-name: Roll of Duct Tape
+    amount: 10
+    category: decimation_resources
+    reward-caps: 20
+
+  Resource1:
+    description: "WD-40 is a valuable crafting resource."
+    type: COLLECT_ITEM
+    target: ItemScrapWD40
+    target-display-name: WD-40 Canister
+    amount: 10
+    category: decimation_resources
+    reward-caps: 20
+
+  Resource2:
+    description: "Computer parts are hard to find but very useful."
+    type: COLLECT_ITEM
+    target: ItemScrapMonitorCPU
+    target-display-name: Computer CPU
+    amount: 5
+    category: decimation_resources
+    reward-caps: 35
+
+  Resource3:
+    description: "Propane tanks are useful and dangerous crafting material."
+    type: COLLECT_ITEM
+    target: ItemScrapPropaneTank
+    target-display-name: Propane Tank
+    amount: 5
+    category: decimation_resources
+    reward-caps: 25

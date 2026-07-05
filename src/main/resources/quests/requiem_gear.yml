@@ -1,0 +1,73 @@
+quests:
+
+  Gear:
+    description: "Get your hands on an AS-Val, a Requiem suppressed weapon."
+    type: COLLECT_ITEM
+    target: asval
+    target-display-name: AS-Val
+    amount: 1
+    category: requiem_gear
+    reward-caps: 60
+
+  Gear1:
+    description: "Get an AA-12 automatic shotgun."
+    type: COLLECT_ITEM
+    target: aa12
+    target-display-name: AA-12
+    amount: 1
+    category: requiem_gear
+    reward-caps: 55
+
+  Gear2:
+    description: "Get a Barrett 50cal, one of the strongest rifles from Requiem."
+    type: COLLECT_ITEM
+    target: barrett
+    target-display-name: Barrett 50cal
+    amount: 1
+    category: requiem_gear
+    reward-caps: 90
+
+  Gear3:
+    description: "Collect 5 AKM Magazines - useful ammo for Requiem weapons."
+    type: COLLECT_ITEM
+    target: akmMag
+    target-display-name: AKM Magazine
+    amount: 5
+    category: requiem_gear
+    reward-caps: 30
+
+  Gear4:
+    description: "Find a Juggernaut Chestplate, top-tier Requiem armor."
+    type: COLLECT_ITEM
+    target: juggernautHelmWhite
+    target-display-name: "Juggernaut Helmet (White)"
+    amount: 1
+    category: requiem_gear
+    reward-caps: 70
+
+  Gear5:
+    description: "Acquire a Special Operations Chestplate."
+    type: COLLECT_ITEM
+    target: marinesfVest
+    target-display-name: Special Operations Chestplate
+    amount: 1
+    category: requiem_gear
+    reward-caps: 60
+
+  Gear6:
+    description: "Find a pair of Marshal Night Vision Goggles."
+    type: COLLECT_ITEM
+    target: nvgoggles_marshal
+    target-display-name: Marshal Night Vision Goggles
+    amount: 1
+    category: requiem_gear
+    reward-caps: 50
+
+  Gear7:
+    description: "Acquire an SV Dragunova marksman rifle."
+    type: COLLECT_ITEM
+    target: svd
+    target-display-name: SV Dragunova
+    amount: 1
+    category: requiem_gear
+    reward-caps: 60

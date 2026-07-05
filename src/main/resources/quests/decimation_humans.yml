@@ -1,0 +1,42 @@
+quests:
+
+  Human:
+    description: "Bandits threaten survivors across the wasteland."
+    type: KILL_ENTITY
+    target: Bandit
+    target-display-name: Bandit
+    amount: 5
+    category: decimation_humans
+    reward-item: ItemScrapPliers
+    reward-item-amount: 5
+
+  Human1:
+    description: "Eliminate 3 Soldiers to raid their gear."
+    type: KILL_ENTITY
+    target: Soldier
+    target-display-name: Soldier
+    amount: 3
+    category: decimation_humans
+    reward-item: ItemScrapWrench
+    reward-item-amount: 5
+
+  Human2:
+    description: "Hazmat units are well protected, take them down carefully."
+    type: KILL_ENTITY
+    target: Hazmat
+    target-display-name: Hazmat
+    amount: 3
+    category: decimation_humans
+    reward-item: ItemScrapWaterFilter
+    reward-item-amount: 3
+
+  Human3:
+    description: "Mechs are heavily armored automated hostiles."
+    type: KILL_ENTITY
+    target: Mech
+    target-display-name: Mech
+    amount: 1
+    category: decimation_humans
+    reward-item: ItemScrapMonitorCPU
+    reward-item-amount: 2
+    reward-caps: 30

@@ -1,0 +1,57 @@
+quests:
+
+  Zombie:
+    description: "Clear out the basic infected roaming the streets."
+    type: KILL_ENTITY
+    target: Infected
+    target-display-name: Infected
+    amount: 20
+    category: decimation_zombies
+    reward-caps: 15
+
+  Zombie1:
+    description: "Take down a Hulk, one of the deadliest mutated infected."
+    type: KILL_ENTITY
+    target: Hulk
+    target-display-name: Hulk
+    amount: 1
+    category: decimation_zombies
+    reward-caps: 40
+
+  Zombie2:
+    description: "Kill 5 Bloaters without getting caught in the blast."
+    type: KILL_ENTITY
+    target: Bloater
+    target-display-name: Bloater
+    amount: 5
+    category: decimation_zombies
+    reward-item: ItemScrapWD40
+    reward-item-amount: 3
+
+  Zombie3:
+    description: "Frail infected are weak but still a threat in groups."
+    type: KILL_ENTITY
+    target: Frail
+    target-display-name: Frail
+    amount: 10
+    category: decimation_zombies
+    reward-caps: 8
+
+  Zombie4:
+    description: "Infected Crawlers are slow but dangerous in numbers."
+    type: KILL_ENTITY
+    target: InfectedCrawler
+    target-display-name: Infected Crawler
+    amount: 10
+    category: decimation_zombies
+    reward-caps: 10
+
+  Zombie5:
+    description: "Infected Dogs are fast, take them down before they catch you."
+    type: KILL_ENTITY
+    target: InfectedDog
+    target-display-name: Infected Dog
+    amount: 10
+    category: decimation_zombies
+    reward-item: ItemScrapDuctTape
+    reward-item-amount: 5

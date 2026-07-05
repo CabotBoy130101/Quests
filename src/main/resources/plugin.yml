@@ -1,0 +1,14 @@
+name: Quest
+main: com.CabotBoy13010.quest.QuestPlugin
+version: 1
+api-version: "1.7.10"
+author: [CabotBoy13010]
+description: Quest
+commands:
+  quest:
+    description: List, activate, deactivate and inspect quests.
+    usage: /quest [list|active|activate|deactivate|info|debug|reload] [name]
+permissions:
+  quest.reload:
+    description: Allows reloading quest files
+    default: op
