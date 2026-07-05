@@ -660,12 +660,12 @@ marineblackVestMedical              DECI_MARINEBLACKVESTMEDICAL
 marinemarshalBoots                  DECI_MARINEMARSHALBOOTS
 marinemarshalHelm                   DECI_MARINEMARSHALHELM
 marinemarshalPants                  DECI_MARINEMARSHALPANTS
-marinemarshalVest                   DECI_MARINEMARSHALVEST                   CONFIRMED
-marinesfBoots                       DECI_MARINESFBOOTS                       CONFIRMED
-marinesfHelm                        DECI_MARINESFHELM                        CONFIRMED
-marinesfPants                       DECI_MARINESFPANTS                       CONFIRMED
-marinesfVest                        DECI_MARINESFVEST                        CONFIRMED
-militaryvestgray                    DECI_MILITARYVESTGRAY                    CONFIRMED
-nvgoggles_marshal                   DECI_NVGOGGLES_MARSHAL                   CONFIRMED
-svd                                 DECI_SVD                                 CONFIRMED
-testvest                            DECI_TESTVEST                            CONFIRMED
+marinemarshalVest                   DECI_MARINEMARSHALVEST
+marinesfBoots                       DECI_MARINESFBOOTS
+marinesfHelm                        DECI_MARINESFHELM
+marinesfPants                       DECI_MARINESFPANTS
+marinesfVest                        DECI_MARINESFVEST
+militaryvestgray                    DECI_MILITARYVESTGRAY
+nvgoggles_marshal                   DECI_NVGOGGLES_MARSHAL
+svd                                 DECI_SVD
+testvest                            DECI_TESTVEST
