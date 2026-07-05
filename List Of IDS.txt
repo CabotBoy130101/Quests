@@ -636,31 +636,30 @@ vz58Mag                             DECI_VZ58MAG
 xm177                               DECI_XM177                              
 xm177Mag                            DECI_XM177MAG                           
 
-=== REQUIEM ITEMS (weapons/armor/gear) - only individually-confirmed IDs listed ===
-Registered ID                       Bukkit Material name (reference only)    Status
------------------------------------ ---------------------------------------- ------
-ItemHugeMilitaryPack_Gray           DECI_ITEMHUGEMILITARYPACK_GRAY           CONFIRMED
-aa12                                DECI_AA12                                CONFIRMED
-akmMag                              DECI_AKMMAG                              CONFIRMED
-asval                               DECI_ASVAL                               CONFIRMED
-balaclava_snow                      DECI_BALACLAVA_SNOW                      CONFIRMED
-barrett                             DECI_BARRETT                             CONFIRMED
-juggernautBootsGolden               DECI_JUGGERNAUTBOOTSGOLDEN               CONFIRMED
-juggernautBootsPink                 DECI_JUGGERNAUTBOOTSPINK                 CONFIRMED
-juggernautBootsWhite                DECI_JUGGERNAUTBOOTSWHITE                CONFIRMED
-juggernautHelmGolden                DECI_JUGGERNAUTHELMGOLDEN                CONFIRMED
-juggernautHelmPink                  DECI_JUGGERNAUTHELMPINK                  CONFIRMED
-juggernautHelmWhite                 DECI_JUGGERNAUTHELMWHITE                 CONFIRMED
-juggernautPantsGolden               DECI_JUGGERNAUTPANTSGOLDEN               CONFIRMED
-juggernautPantsPink                 DECI_JUGGERNAUTPANTSPINK                 CONFIRMED
-juggernautPantsWhite                DECI_JUGGERNAUTPANTSWHITE                CONFIRMED
-juggernautVestGolden                DECI_JUGGERNAUTVESTGOLDEN                CONFIRMED
-juggernautVestPink                  DECI_JUGGERNAUTVESTPINK                  CONFIRMED
-juggernautVestWhite                 DECI_JUGGERNAUTVESTWHITE                 CONFIRMED
-marineblackVestMedical              DECI_MARINEBLACKVESTMEDICAL              CONFIRMED
-marinemarshalBoots                  DECI_MARINEMARSHALBOOTS                  CONFIRMED
-marinemarshalHelm                   DECI_MARINEMARSHALHELM                   CONFIRMED
-marinemarshalPants                  DECI_MARINEMARSHALPANTS                  CONFIRMED
+=== REQUIEM ITEMS ===
+----------------------------------- ----------------------------------------
+ItemHugeMilitaryPack_Gray           DECI_ITEMHUGEMILITARYPACK_GRAY
+aa12                                DECI_AA12
+akmMag                              DECI_AKMMAG
+asval                               DECI_ASVAL
+balaclava_snow                      DECI_BALACLAVA_SNOW
+barrett                             DECI_BARRETT
+juggernautBootsGolden               DECI_JUGGERNAUTBOOTSGOLDEN
+juggernautBootsPink                 DECI_JUGGERNAUTBOOTSPINK
+juggernautBootsWhite                DECI_JUGGERNAUTBOOTSWHITE
+juggernautHelmGolden                DECI_JUGGERNAUTHELMGOLDEN
+juggernautHelmPink                  DECI_JUGGERNAUTHELMPINK
+juggernautHelmWhite                 DECI_JUGGERNAUTHELMWHITE
+juggernautPantsGolden               DECI_JUGGERNAUTPANTSGOLDEN
+juggernautPantsPink                 DECI_JUGGERNAUTPANTSPINK
+juggernautPantsWhite                DECI_JUGGERNAUTPANTSWHITE
+juggernautVestGolden                DECI_JUGGERNAUTVESTGOLDEN
+juggernautVestPink                  DECI_JUGGERNAUTVESTPINK
+juggernautVestWhite                 DECI_JUGGERNAUTVESTWHITE
+marineblackVestMedical              DECI_MARINEBLACKVESTMEDICAL
+marinemarshalBoots                  DECI_MARINEMARSHALBOOTS
+marinemarshalHelm                   DECI_MARINEMARSHALHELM
+marinemarshalPants                  DECI_MARINEMARSHALPANTS
 marinemarshalVest                   DECI_MARINEMARSHALVEST                   CONFIRMED
 marinesfBoots                       DECI_MARINESFBOOTS                       CONFIRMED
 marinesfHelm                        DECI_MARINESFHELM                        CONFIRMED

@@ -37,7 +37,7 @@ quests:
     reward-caps: 30
 
   Gear4:
-    description: "Find a Juggernaut Chestplate, top-tier Requiem armor."
+    description: "Find a Juggernaut Helmet, top-tier Requiem armor."
     type: COLLECT_ITEM
     target: juggernautHelmWhite
     target-display-name: "Juggernaut Helmet (White)"
